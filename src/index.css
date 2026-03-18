@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --color-red-50: #fdf3f0;
+  --color-red-100: #fbe5de;
+  --color-red-200: #f6c5b6;
+  --color-red-300: #efa089;
+  --color-red-400: #e57255;
+  --color-red-500: #d84b2b;
+  --color-red-600: #a02c03;
+  --color-red-700: #812202;
+  --color-red-800: #6a1d03;
+  --color-red-900: #581a05;
+}
